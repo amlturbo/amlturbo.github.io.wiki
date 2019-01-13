@@ -36,7 +36,7 @@ Once the server starts the terminal will output something like `Server running..
 
 ### Edit Away
 At this point, the server will automatically update pages as you make changes to them. Here are some links to edit different things about the site:
-* [Quickstart Guide](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/) from the designer, see the links on the left for things like how the template is structured, changing images, etc.
+* [Quickstart Guide](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) from the designer, see the links on the left for things like how the template is structured, changing images, etc.
 * Basic Site Properties (Name, etc)
 * Links to pages on the site
 * Adding a post
