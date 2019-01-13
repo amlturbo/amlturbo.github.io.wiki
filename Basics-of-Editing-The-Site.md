@@ -37,6 +37,6 @@ Once the server starts the terminal will output something like `Server running..
 ### Edit Away
 At this point, the server will automatically update pages as you make changes to them. Here are some links to edit different things about the site:
 * [Quickstart Guide](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) from the designer, see the links on the left for things like how the template is structured, changing images, etc.
-* Basic Site Properties (Name, etc)
-* Links to pages on the site
+* [Basic Site Properties](https://github.com/amlturbo/amlturbo.github.io/wiki/Basic-Site-Properties) (Name, etc)
+* [Links to pages on the site](https://github.com/amlturbo/amlturbo.github.io/wiki/Site-Navigation-(Links-to-other-pages))
 * Adding a post
