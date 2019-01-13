@@ -1,0 +1,1 @@
+All of the fundamental options for the site can be configured using the **_config.yml** file in the site root. This contains things such as the site name, author info, and whether commenting is enabled.
