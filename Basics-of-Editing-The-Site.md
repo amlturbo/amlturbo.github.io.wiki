@@ -2,14 +2,14 @@
 Open a terminal and change directories to your blog, e.g.,
 
 ### Open your site folder
-`bash
+`
 cd ~/Documents/GitHub/amlturbo.github.io
 `
 
 The site uses something called Ruby to generate the actual HTML content from your markdown files and the site template. To start this, **open a terminal** and type:
 
 ### Start Ruby
-`bash
+`
 rvm use 2.6
 `
 
@@ -17,19 +17,19 @@ This will tell the Ruby Version Manager (RVM) to use the specific version of Rub
 
 Next, we need to make sure that Jekyll (The software that generates your site) and bundler are installed. Try:
 
-`bash
+`
 jekyll --version
 `
 
 If that doesn't work, run the following command to install them:
 
-`bash
+`
 gem install bundler jekyll
 `
 ### Launch The Test Server
 To launch the local test server, which auto-regenerates your site as you make changes and lets you view them from your browser, run
 
-`bash
+`
 bundle exec jekyll serve
 `
 Once the server starts the terminal will output something like `Server running...` then you can browse to the site. [Click here](http://localhost:4000) or open a new browser tab and navigate to `http://localhost:4000`
