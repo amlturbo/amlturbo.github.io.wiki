@@ -33,3 +33,9 @@ To launch the local test server, which auto-regenerates your site as you make ch
 bundle exec jekyll serve
 `
 Once the server starts the terminal will output something like `Server running...` then you can browse to the site. [Click here](http://localhost:4000) or open a new browser tab and navigate to `http://localhost:4000`
+
+### Edit Away
+At this point, the server will automatically update pages as you make changes to them. Here are some links to edit different things about the site:
+* Basic Site Properties (Name, etc)
+* Links to pages on the site
+* Adding a post
